@@ -1,0 +1,121 @@
+/* ===== LAYOUT UTAMA UNTUK STICKY FOOTER ===== */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Konten utama akan mengembang */
+main, .container:first-of-type, .content-wrapper {
+    flex: 1 0 auto;
+    width: 100%;
+}
+
+/* Footer selalu di bawah */
+footer {
+    flex-shrink: 0;
+    width: 100%;
+    margin-top: auto; /* Ini yang penting! */
+}
+
+/* ===== HERO SECTION ===== */
+.hero-section {
+    padding: 3rem 0;
+}
+
+/* ===== CARD STYLING ===== */
+.stat-card, .feature-card, .card {
+    transition: all 0.2s ease;
+    border: 1px solid #e9ecef;
+}
+
+.stat-card:hover, .feature-card:hover, .card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 .5rem 1rem rgba(0,0,0,.05)!important;
+    border-color: #dee2e6;
+}
+
+.feature-number {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.progress {
+    height: 6px;
+    background-color: #e9ecef;
+}
+
+/* ===== UTILITY BACKGROUND ===== */
+.bg-soft-primary { background-color: #eef2ff; }
+.bg-soft-success { background-color: #e7f5e8; }
+.bg-soft-warning { background-color: #fff4e5; }
+.bg-soft-danger { background-color: #fee9e7; }
+
+/* ===== RESPONSIVE BREAKPOINTS ===== */
+@media (max-width: 768px) {
+    .hero-section {
+        padding: 2rem 0;
+        text-align: center;
+    }
+    
+    .hero-section .display-4 {
+        font-size: 2rem;
+    }
+    
+    .hero-section .d-flex {
+        justify-content: center;
+    }
+    
+    .cta-section .display-6 {
+        font-size: 1.5rem;
+    }
+    
+    .cta-section .btn {
+        width: 100%;
+        margin-bottom: 0.5rem;
+    }
+    
+    .cta-section .d-flex {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-section .display-4 {
+        font-size: 1.75rem;
+    }
+    
+    .hero-section .lead {
+        font-size: 1rem;
+    }
+    
+    .stat-card {
+        padding: 1.25rem !important;
+    }
+    
+    .stat-value {
+        font-size: 1.5rem !important;
+    }
+    
+    .display-5 {
+        font-size: 1.75rem;
+    }
+    
+    .display-6 {
+        font-size: 1.35rem;
+    }
+    
+    .container {
+        padding-left: 1.25rem;
+        padding-right: 1.25rem;
+    }
+}
